@@ -14,29 +14,29 @@ Também fiz questão de incluir algumas validações para deixar o app mais inte
 
 Exemplo realizado: 5 + 3 = 8
 
-![Soma](imagens/SOMA.png)
-![Soma Resultado](imagens/RESULTADO_SOMA.png)
+![Soma](IMAGES/SOMA.png)
+![Soma Resultado](IMAGES/RESULTADO_SOMA.png)
 ---
 
 ### Subtração
 
 Exemplo realizado: 10 - 4 = 6
 
-![Subtração](imagens/subtracao.png)
-![Subtração](imagens/subtracao_resultado.png)
+![Subtração](IMAGES/subtracao.png)
+![Subtração](IMAGES/resultado_subtracao.png)
 ---
 
 ### Multiplicação
 
 Exemplo realizado: 7 × 5 = 35
 
-![Multiplicação](imagens/multiplicacao.png)
-![Multiplicação](imagens/multiplicacao_resultado.png)
+![Multiplicação](IMAGES/multiplicacao.png)
+![Multiplicação](IMAGES/resultado_multiplicacao.png)
 ---
 
 ### Divisão
 
 Exemplo realizado: 20 ÷ 4 = 5
 
-![Divisão](imagens/divisao.png)
-![Divisão](imagens/divisao_resultado.png)
+![Divisão](IMAGES/divisao.png)
+![Divisão](IMAGES/resultado_divisao.png)
