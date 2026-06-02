@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora</title>
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+<form id="formCalc">
+  <div class="calculadora">
+    <input type="text" id="display" class="display" readonly required>
+
+    <div class="botoes">
+      <button type="button" class="ac" onclick="limparTudo()">AC</button>
+      <button type="button" class="del" onclick="apagar()">DEL</button>
+      <button type="button" class="operador" onclick="adicionar('/')">÷</button>
+      <button type="button" class="operador" onclick="adicionar('*')">×</button>
+
+      <button type="button" class="numero" onclick="adicionar('7')">7</button>
+      <button type="button" class="numero" onclick="adicionar('8')">8</button>
+      <button type="button" class="numero" onclick="adicionar('9')">9</button>
+      <button type="button" class="operador" onclick="adicionar('-')">-</button>
+
+      <button type="button" class="numero" onclick="adicionar('4')">4</button>
+      <button type="button" class="numero" onclick="adicionar('5')">5</button>
+      <button type="button" class="numero" onclick="adicionar('6')">6</button>
+      <button type="button" class="operador" onclick="adicionar('+')">+</button>
+
+      <button type="button" class="numero" onclick="adicionar('1')">1</button>
+      <button type="button" class="numero" onclick="adicionar('2')">2</button>
+      <button type="button" class="numero" onclick="adicionar('3')">3</button>
+
+      <button type="button" class="numero" onclick="adicionar('0')">0</button>
+      <button type="button" class="numero" onclick="adicionar('.')">.</button>
+
+      <button type="submit" class="igual">=</button>
+    </div>
+  </div>
+</form>
+
+<script src="script.js">
+
+</script>
+
+</body>
+</html>
